@@ -1,0 +1,1 @@
+* `Corrosion` each round apply damage equal to level of corrosiion and then decrease level of corrosion by one. Each corrosion damage increase level of corrosion.
